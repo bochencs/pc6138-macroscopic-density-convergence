@@ -1,0 +1,20 @@
+{
+  "id": "PC-006138",
+  "title": "Conditions on pair potentials for macroscopic density convergence of ground-state configurations",
+  "statement": "For a stable radial pair potential V in Rᵈ tending to zero at infinity and with an attractive well, let X_N be a configuration attaining the infimum of Σ_{i<j}V(|x_i−x_j|) over N particles in free space. Assume such minimizers exist, for example under appropriate strict binding and regularity conditions. Find sufficient hypotheses on V so that for every sequence of exact minimizers the measures M_N=N⁻¹Σ_{i=1}^Nδ_{N⁻¹ᐟᵈx_i}, after translations and subsequence extraction, converge weakly as measures to m(x)dx with m≥0, m∈L∞(Rᵈ), compact support, and ∫m(x)dx=1. The limit describes a macroscopic aggregate with a bounded number density.",
+  "sources": [
+    {
+      "title": "The Crystallization Conjecture: A Review",
+      "venue": "EMS Surveys in Mathematical Sciences, EMS, 2015",
+      "year": 2015,
+      "url": "https://arxiv.org/abs/1504.01153",
+      "role": "posed"
+    },
+    {
+      "venue": "Calc. Var. PDE 44 (2012)",
+      "year": 2009,
+      "url": "https://arxiv.org/abs/0909.0927",
+      "role": "progress"
+    }
+  ]
+}
